@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Activity 18 Vowel Replacer\bin\Debug\Activity 18 Vowel Replacer.exe.config
+C:\Users\HP\source\repos\Activity 18 Vowel Replacer\bin\Debug\Activity 18 Vowel Replacer.exe
+C:\Users\HP\source\repos\Activity 18 Vowel Replacer\bin\Debug\Activity 18 Vowel Replacer.pdb
+C:\Users\HP\source\repos\Activity 18 Vowel Replacer\obj\Debug\Activity 18 Vowel Replacer.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Activity 18 Vowel Replacer\obj\Debug\Activity 18 Vowel Replacer.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Activity 18 Vowel Replacer\obj\Debug\Activity 18 Vowel Replacer.exe
+C:\Users\HP\source\repos\Activity 18 Vowel Replacer\obj\Debug\Activity 18 Vowel Replacer.pdb
